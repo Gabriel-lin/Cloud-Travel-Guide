@@ -55,13 +55,14 @@
       "speciesId": "swallow",
       "kind": "song",
       "src": "/audio/birds/swallow/song-01.wav",
-      "duration": 4,
-      "xcId": "XC1094453",
-      "recordist": "David Darrell-Lambert",
+      "duration": 6.09,
+      "xcId": "XC1029134",
+      "recordist": "Shuangqi Liu",
       "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
-      "sourceUrl": "https://data.biodiversitydata.nl/xeno-canto/observation/XC1094453",
+      "sourceUrl": "https://data.biodiversitydata.nl/xeno-canto/observation/XC1029134",
       "scientific": "Hirundo rustica",
-      "dataset": "GBIF/Xeno-canto 10.15468/qv0ksn"
+      "dataset": "GBIF/Xeno-canto 10.15468/qv0ksn",
+      "note": "Strophe (twitter + terminal rattle) from 12.21 s of the recording (band-passed, denoised); sung in the Sing clip of /models/swallow.glb"
     },
     {
       "speciesId": "swallow",

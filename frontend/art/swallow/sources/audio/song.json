@@ -1,0 +1,16 @@
+{
+    "xcId":  "XC1029134",
+    "recordist":  "Shuangqi Liu",
+    "license":  "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourceUrl":  "https://data.biodiversitydata.nl/xeno-canto/observation/XC1029134",
+    "audioUrl":  "https://xeno-canto.org/sounds/uploaded/FRENVBIZTF/XC1029134-250710_0713.wav",
+    "scientific":  "Hirundo rustica",
+    "file":  "XC1029134-excerpt-10s.wav",
+    "fileStart":  10,
+    "fileNote":  "seconds 10-19 of the recording, mono, peak-normalised (all later steps normalise again)",
+    "phrase":  [
+                   2.36,
+                   7.95
+               ],
+    "web":  "/audio/birds/swallow/song-01.wav"
+}

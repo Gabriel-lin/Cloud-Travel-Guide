@@ -25,3 +25,11 @@ export {
   type BluethroatClip,
   type LoadBluethroatOptions,
 } from "./bluethroat";
+export {
+  SWALLOW_MODEL,
+  SWALLOW_SONG,
+  loadSwallow,
+  SwallowSongLayer,
+  type SwallowClip,
+  type LoadSwallowOptions,
+} from "./swallow";
