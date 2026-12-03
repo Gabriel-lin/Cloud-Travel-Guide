@@ -96,7 +96,8 @@ function bone(root: Object3D, name: string): Object3D {
   return found;
 }
 
-describe("sparrow.glb", () => {
+// Rebuilt with `npm run art:sparrow`. Absent until that pipeline has been run.
+describe.skipIf(!existsSync(GLB))("sparrow.glb", () => {
   it(
     "loads through the project's glTF loader with its three clips, the call cue and the call recording",
     async () => {

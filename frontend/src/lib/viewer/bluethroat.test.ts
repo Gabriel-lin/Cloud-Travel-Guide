@@ -96,7 +96,8 @@ function bone(root: Object3D, name: string): Object3D {
   return found;
 }
 
-describe("bluethroat.glb", () => {
+// Rebuilt with `npm run art:bluethroat`. Absent until that pipeline has been run.
+describe.skipIf(!existsSync(GLB))("bluethroat.glb", () => {
   it(
     "loads through the project's glTF loader with both clips, their audio cue and the song file",
     async () => {

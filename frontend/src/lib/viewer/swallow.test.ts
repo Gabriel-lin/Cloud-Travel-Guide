@@ -101,7 +101,8 @@ async function load(sink: RecordingSink) {
   return loadSwallow(loader, { src: withoutTextures(readFileSync(GLB)), load: { format: "glb" }, audio: sink });
 }
 
-describe("swallow.glb", () => {
+// Rebuilt with `npm run art:swallow`. Absent until that pipeline has been run.
+describe.skipIf(!existsSync(GLB))("swallow.glb", () => {
   it(
     "loads through the project's glTF loader with all three clips, the song cue and the song file",
     async () => {
