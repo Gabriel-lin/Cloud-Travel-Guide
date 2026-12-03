@@ -26,6 +26,8 @@ export interface CueAudioSink {
 }
 
 export type ClipPlayerEvent =
+  | { type: "play"; clip: string }
+  | { type: "stop"; clip: string }
   | { type: "marker"; clip: string; marker: string; time: number }
   | { type: "cue"; clip: string; cue: AudioCue; offset: number }
   | { type: "loop"; clip: string }
@@ -184,6 +186,7 @@ export class ClipPlayer implements SceneUpdatable {
     this.finished = false;
     this.mixer.update(0);
     this.syncAudio(next.time);
+    this.emit({ type: "play", clip: name });
     return true;
   }
 
@@ -201,11 +204,13 @@ export class ClipPlayer implements SceneUpdatable {
   }
 
   stop(): void {
+    const was = this.name;
     this.stopVoices();
     this.finishFadeOut();
     this.action?.stop();
     this.action = null;
     this.name = null;
+    if (was) this.emit({ type: "stop", clip: was });
   }
 
   /** 跳到片段内某一时刻(秒);暂停状态下也会刷新姿态。 */

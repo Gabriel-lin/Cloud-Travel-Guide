@@ -1,0 +1,62 @@
+[
+    {
+        "xc":  "XC843703",
+        "who":  "Wonseok Jang",
+        "lic":  "by-nc-sa/4.0",
+        "beh":  "song, call",
+        "ssp":  "gutturalis",
+        "country":  "KR",
+        "year":  2023,
+        "url":  "https://xeno-canto.org/sounds/uploaded/RVLNPQSYVW/XC843703-230423_1449%28%EC%A0%9C%EB%B9%84%2C-%ED%8F%89%EC%B0%BD%EC%9D%8D%EB%82%B4%2C-am5%EC%8B%9C10%EB%B6%84%29.WAV.wav"
+    },
+    {
+        "xc":  "XC994842",
+        "who":  "Feather V",
+        "lic":  "by-nc-sa/4.0",
+        "beh":  "song",
+        "ssp":  null,
+        "country":  "CN",
+        "year":  2025,
+        "url":  "https://xeno-canto.org/sounds/uploaded/GZUBDKWLGI/XC994842-barn-swallow-01-1221.wav"
+    },
+    {
+        "xc":  "XC1029134",
+        "who":  "Shuangqi Liu",
+        "lic":  "by-nc-sa/4.0",
+        "beh":  "song, call",
+        "ssp":  null,
+        "country":  "CN",
+        "year":  2025,
+        "url":  "https://xeno-canto.org/sounds/uploaded/FRENVBIZTF/XC1029134-250710_0713.wav"
+    },
+    {
+        "xc":  "XC723163",
+        "who":  "Geoff Carey",
+        "lic":  "by-nc-sa/4.0",
+        "beh":  "song",
+        "ssp":  "gutturalis",
+        "country":  "CN",
+        "year":  2019,
+        "url":  "https://xeno-canto.org/sounds/uploaded/LBWCUENEBH/XC723163-Hirundo%20rustica%20gutturalis%20T5085.mp3"
+    },
+    {
+        "xc":  "XC339821",
+        "who":  "Tom Wulf",
+        "lic":  "by-nc-sa/4.0",
+        "beh":  "song",
+        "ssp":  "gutturalis",
+        "country":  "RU",
+        "year":  2016,
+        "url":  "https://xeno-canto.org/sounds/uploaded/XVXHTBZRRW/XC339821-Barn%20Swallow%20%28ssp.%20gutturalis%29%20song%2020160517%200715%20RUS%20OA%20Muraviovka%20Park%20TW%20LS_5.mp3"
+    },
+    {
+        "xc":  "XC616076",
+        "who":  "Kuan-Chieh (Chuck) Hung, Taiwanbirdguide.com",
+        "lic":  "by-nc-sa/4.0",
+        "beh":  "song",
+        "ssp":  null,
+        "country":  "TW",
+        "year":  2021,
+        "url":  "https://xeno-canto.org/sounds/uploaded/SFPCKSRWSJ/XC616076-001_20210119_132844_D100%E5%AE%B6%E7%87%95S4%E8%B5%A4%E8%85%B0%E7%87%95S3_%E5%B8%83%E8%A2%8B%E6%9F%90%E8%99%95_YN_NORM_120D.mp3"
+    }
+]
