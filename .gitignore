@@ -84,6 +84,10 @@ coverage/
 docker-compose.override.yml
 docker-compose.*.local.yml
 
+# --- Blender numbered backups (filename.blend1). The art pipeline deletes these after save. ---
+*.blend[1-9]
+*.blend[1-9][0-9]
+
 # --- Misc local tooling ---
 .cache/
 .turbo/

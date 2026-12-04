@@ -53,6 +53,12 @@ Thumbs.db
 .vercel/
 .turbo/
 
+# --- Generated bird models (rebuild with the art pipeline when needed) ---
+#   npm run art:bluethroat
+#   npm run art:sparrow
+#   npm run art:swallow
+public/models/*.glb
+
 # --- Local editor overrides (project .vscode may be shared at repo root) ---
 .vscode/*
 !.vscode/extensions.json
